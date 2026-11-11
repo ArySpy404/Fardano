@@ -1,0 +1,31 @@
+@font-face {
+    font-family: "Vazir-matn";
+    src: url(../../font/Vazirmatn-VariableFont_wght.ttf);
+}
+
+.nav {
+    direction: rtl;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: auto 40px 20px 40px;
+    border-bottom: 1px solid #20201D;
+    font-family: "Vazirmatn" , sans-serif;
+    color: #20201D;
+    padding-top: 20px;
+}
+.nav .date {
+    font-weight: 500;
+}
+
+.nav a {
+    color: #20201D;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.auth {
+    background-color: #c3705f;
+    padding: 8px;
+    border-radius: 12px;
+}
