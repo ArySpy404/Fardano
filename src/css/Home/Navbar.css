@@ -1,31 +1,206 @@
 @font-face {
-    font-family: "Vazir-matn";
-    src: url(../../font/Vazirmatn-VariableFont_wght.ttf);
+  font-family: "Vazirmatn";
+  src: url("../../font/Vazirmatn-VariableFont_wght.ttf");
+  font-weight: 100 900;
 }
 
-.nav {
-    direction: rtl;
-    display: flex;
-    align-items: center;
+nav {
+  direction: rtl;
+  width: 100%;
+  min-height: 105px;
+  padding: 12px 4%;
+  margin: 0;
+  box-sizing: border-box;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: #F1E8D5;
+  border-bottom: 1px solid rgba(32, 32, 29, 0.16);
+
+  font-family: "Vazirmatn", sans-serif;
+  color: #20201D;
+  position: relative;
+  z-index: 10;
+}
+
+.name-logo {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-width: 245px;
+}
+
+
+.name-logo h1 {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  margin: 0;
+  color: #20201D;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.8;
+  white-space: nowrap;
+}
+
+.name-logo h1 span {
+  color: #202F3D;
+  font-size: 29px;
+  font-weight: 900;
+  line-height: 1.25;
+  letter-spacing: -1.5px;
+}
+
+.shortcuts {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(18px, 3vw, 40px);
+  flex: 1;
+}
+
+.shortcut {
+  display: flex;
+  align-items: center;
+}
+
+.shortcut a {
+  position: relative;
+  display: inline-block;
+  padding: 14px 0;
+  color: #37352F;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.25s ease;
+}
+
+.shortcut a::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 3px;
+  width: 0;
+  height: 3px;
+  background: #D5B16B;
+  transition: width 0.25s ease;
+}
+
+.shortcut a:hover {
+  color: #A16E35;
+}
+
+.shortcut a:hover::after,
+.shortcut a.active::after {
+  width: 100%;
+}
+
+.shortcut a.active {
+  color: #8D652F;
+}
+
+.login-register {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  min-width: 150px;
+}
+
+.login-register a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 125px;
+  padding: 11px 18px;
+  box-sizing: border-box;
+
+  color: #F1E8D5;
+  background: #202F3D;
+  border: 1px solid #202F3D;
+
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.login-register a:hover {
+  background: #C34A32;
+  border-color: #C34A32;
+}
+
+@media (max-width: 1000px) {
+  nav {
+    padding: 12px 25px;
+  }
+
+  .name-logo {
+    min-width: auto;
+  }
+
+  .shortcuts {
+    gap: 20px;
+  }
+
+  .login-register {
+    min-width: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  nav {
+    flex-wrap: wrap;
     justify-content: space-between;
-    margin: auto 40px 20px 40px;
-    border-bottom: 1px solid #20201D;
-    font-family: "Vazirmatn" , sans-serif;
-    color: #20201D;
-    padding-top: 20px;
-}
-.nav .date {
-    font-weight: 500;
+    gap: 14px;
+    padding: 15px 20px;
+  }
+
+  .name-logo h1 span {
+    font-size: 24px;
+  }
+
+  .shortcuts {
+    order: 3;
+    flex-basis: 100%;
+    justify-content: center;
+    border-top: 1px solid rgba(32, 32, 29, 0.12);
+    padding-top: 8px;
+    gap: 28px;
+  }
 }
 
-.nav a {
-    color: #20201D;
-    text-decoration: none;
-    font-weight: 500;
-}
+@media (max-width: 480px) {
+  nav {
+    padding: 14px;
+  }
 
-.auth {
-    background-color: #c3705f;
-    padding: 8px;
-    border-radius: 12px;
+  .name-logo h1 {
+    font-size: 10px;
+  }
+
+  .name-logo h1 span {
+    font-size: 21px;
+  }
+
+  .shortcuts {
+    gap: 19px;
+  }
+
+  .shortcut a {
+    font-size: 11px;
+  }
+
+  .login-register a {
+    min-width: auto;
+    padding: 9px 12px;
+    font-size: 11px;
+  }
 }

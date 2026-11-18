@@ -1,0 +1,152 @@
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url(../../font/Vazirmatn-VariableFont_wght.ttf);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+.hero-section {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  direction: ltr;
+
+  width: 100%;
+  min-height: 420px;
+  padding: 30px 5%;
+
+  overflow: hidden;
+  background-color: #f3eee4;
+  font-family: 'Vazirmatn';
+}
+
+.hero-section > img {
+  display: block;
+  flex: 0 1 44%;
+  width: 44%;
+  max-width: 44%;
+  max-height: 420px;
+  min-width: 0;
+
+  object-fit: contain;
+  object-position: center;
+
+  background: transparent;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+}
+
+.hero-content {
+  flex: 0 1 50%;
+  width: 50%;
+  max-width: 560px;
+  min-width: 0;
+
+  direction: rtl;
+  text-align: right;
+}
+
+.hero-content h1 {
+  margin: 0 0 18px;
+  font-size: 3.6rem;
+  font-weight: 900;
+  line-height: 1.35;
+  color: #1b2236;
+  overflow-wrap: break-word;
+}
+
+.hero-content p {
+  margin: 0 0 32px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  line-height: 1.9;
+  color: #2a3042;
+}
+
+.hero-content a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  padding: 14px 30px;
+  background-color: #d9b362;
+  color: #1b2236;
+
+  font-size: 1rem;
+  font-weight: 700;
+  text-decoration: none;
+
+  border-radius: 10px;
+  box-shadow: 0 6px 16px rgba(217, 179, 98, 0.35);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.hero-content a:hover {
+  background-color: #e3c078;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(217, 179, 98, 0.45);
+}
+
+.hero-content a:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 1024px) {
+  .hero-section {
+    min-height: 380px;
+    padding: 30px 4%;
+  }
+
+  .hero-section > img {
+    max-height: 360px;
+  }
+
+  .hero-content {
+    max-width: 440px;
+  }
+
+  .hero-content h1 {
+    font-size: 2.8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    padding: 30px 20px;
+  }
+
+  .hero-section > img {
+    flex: none;
+    width: 75%;
+    max-width: 320px;
+    max-height: 240px;
+  }
+
+  .hero-content {
+    flex: none;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .hero-content h1 {
+    font-size: 2.1rem;
+  }
+
+  .hero-content p {
+    font-size: 1rem;
+  }
+}
