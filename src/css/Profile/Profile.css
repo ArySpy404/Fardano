@@ -1,0 +1,103 @@
+:root {
+  --ivory: #f7f7f4;
+  --navy: #182b42;
+  --blue: #42647d;
+  --gold: #d5b46a;
+  --charcoal: #303238;
+}
+
+.profile {
+  direction: rtl;
+  min-height: 100vh;
+  background: var(--ivory);
+  color: var(--charcoal);
+  font-family: inherit;
+}
+
+.profile-activities {
+  box-sizing: border-box;
+  display: flex;
+  gap: 6px;
+  width: 100%;
+  max-width: 1100px;
+  margin: 32px auto 0;
+  padding: 0 48px;
+}
+
+.profile-activities button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  background: #efeee8;
+  border: 1px solid rgba(213, 180, 106, 0.45);
+  border-radius: 10px;
+  color: var(--blue);
+  font-family: inherit;
+  font-size: 15px;
+  cursor: pointer;
+  transition:
+    background 0.25s ease,
+    color 0.25s ease;
+}
+
+.profile-activities button p {
+  margin: 0;
+}
+
+.profile-activities button svg {
+  width: 20px;
+  height: 20px;
+}
+
+.profile-activities button:hover {
+  background: rgba(24, 43, 66, 0.07);
+}
+
+.profile-activities button.active {
+  background: var(--navy);
+  color: var(--ivory);
+  border-color: var(--navy);
+  border-bottom: 2px solid var(--gold);
+}
+
+.profile-activities button.active svg {
+  color: var(--gold);
+}
+
+.activity-content {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1100px;
+  margin: 20px auto 48px;
+  padding: 0 48px;
+}
+
+.history-layout {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+@media (max-width: 768px) {
+  .profile-activities {
+    margin: 24px 0 0;
+    padding: 0 16px;
+    overflow-x: auto;
+  }
+
+  .profile-activities button {
+    padding: 8px 14px;
+    font-size: 14px;
+    white-space: nowrap;
+  }
+
+  .activity-content {
+    padding: 0 16px;
+  }
+
+  .history-layout {
+    grid-template-columns: 1fr;
+  }
+}

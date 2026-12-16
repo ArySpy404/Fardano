@@ -1,0 +1,57 @@
+.site-banner {
+  width: 100%;
+  height: 132px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #eee5d8;
+  overflow: hidden;
+  border-bottom: 1px solid #e3d9ca;
+}
+
+.banner-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 55%;
+  z-index: 0;
+}
+
+.banner-slogan {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1100px;
+  padding: 0 30px;
+  margin: 0;
+  text-align: right;
+  color: #202a3b;
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 2;
+  text-shadow: 0 1px 5px rgba(248, 244, 237, 0.8);
+}
+
+@media (max-width: 760px) {
+  .site-banner {
+    height: 105px;
+  }
+
+  .banner-slogan {
+    font-size: 12px;
+    padding: 0 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .site-banner {
+    height: 85px;
+  }
+
+  .banner-slogan {
+    font-size: 11px;
+  }
+}

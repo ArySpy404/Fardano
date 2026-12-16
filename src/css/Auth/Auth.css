@@ -1,0 +1,103 @@
+@font-face {
+  font-family: "Vazirmatn";
+  src: url(../../font/Vazirmatn-VariableFont_wght.ttf);
+}
+.auth {
+  --bg: #f7f7f4;
+  --bg-soft: #ecece6;
+  --primary: #182b42;
+  --primary-hover: #42647d;
+  --text: #303238;
+  --muted: #42647d;
+  --accent: #d5b46a;
+  --border: rgba(24, 43, 66, 0.15);
+
+  direction: rtl;
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto 1fr auto;
+  background: var(--bg);
+  color: var(--text);
+  overflow: hidden;
+}
+
+.auth > :first-child,
+.auth > :last-child {
+  grid-column: 1 / -1;
+}
+
+.authentication {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  padding: 40px 24px;
+}
+
+.name-logo {
+  display: flex;
+  align-items: center;
+}
+
+.name-logo {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 420px;
+}
+.change-auth {
+  display: flex;
+  width: 100%;
+  max-width: 420px;
+  padding: 4px;
+  background: var(--bg-soft);
+  border-radius: 12px;
+}
+
+.change-auth button {
+  flex: 1;
+  padding: 10px 0;
+  border: none;
+  border-radius: 9px;
+  background: transparent;
+  color: var(--muted);
+  font-family: "Vazirmatn";
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.change-auth button.active {
+  background: #fff;
+  color: var(--primary);
+  font-weight: 700;
+  box-shadow:
+    0 1px 4px rgba(24, 43, 66, 0.1),
+    inset 0 -2px 0 var(--accent);
+}
+
+.authentication-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-soft);
+  padding: 24px;
+}
+
+.authentication-banner img {
+  max-width: 100%;
+  max-height: 80vh;
+  object-fit: contain;
+}
+
+@media (max-width: 900px) {
+  .auth {
+    grid-template-columns: 1fr;
+  }
+
+  .authentication-banner {
+    display: none;
+  }
+}

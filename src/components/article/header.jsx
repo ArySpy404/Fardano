@@ -1,11 +1,18 @@
+import "../../css/article/header.css";
+import HeaderBanner from "../../svg/banner-no-text.svg";
+
 export default function Header() {
   return (
-    <header className="article-header">
-      <div className="name-logo">
-        <span className="logo"></span>
-        <h1>فردانو</h1>
-        <img src="" alt="header-banner" />
-      </div>
-    </header>
+    <section className="site-banner">
+      <img
+        className="banner-img"
+        src={HeaderBanner}
+        alt="header-banner"
+        aria-hidden="true"
+      />
+      <p className="banner-slogan">
+        نشریه‌ای مستقل برای ساختن فردایی روشن‌تر...
+      </p>
+    </section>
   );
 }

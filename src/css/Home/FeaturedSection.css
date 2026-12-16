@@ -1,7 +1,8 @@
 @font-face {
-  font-family: 'Vazirmatn';
+  font-family: "Vazirmatn";
   src: url(../../font/Vazirmatn-VariableFont_wght.ttf);
 }
+
 .featured-section {
   --navy: #192b3b;
   --navy-light: #263b4d;
@@ -32,7 +33,7 @@
   align-items: stretch;
 
   color: var(--ink);
-  font-family: 'Vazirmatn';
+  font-family: "Vazirmatn";
 }
 
 .featured-section * {
@@ -52,10 +53,12 @@
   flex-shrink: 0;
 }
 
-.forum {
-  grid-area: forum;
+/* Forum */
 
+.featured-forum {
+  grid-area: forum;
   padding: 23px 18px;
+
   background: #f1ece5;
   border: 1px solid #e5ddd2;
   border-radius: 13px;
@@ -63,7 +66,7 @@
   box-shadow: 0 3px 12px #2533430b;
 }
 
-.forum h2 {
+.featured-forum h2 {
   display: flex;
   align-items: center;
   gap: 9px;
@@ -78,13 +81,13 @@
   color: var(--navy);
 }
 
-.forum h2 svg {
+.featured-forum h2 svg {
   width: 23px;
   height: 23px;
   color: var(--navy);
 }
 
-.forum > p {
+.featured-forum > p {
   margin: 0 0 18px;
 
   color: #585b60;
@@ -92,7 +95,7 @@
   line-height: 2.2;
 }
 
-.forum > a {
+.featured-forum > a {
   width: 100%;
   min-height: 42px;
 
@@ -111,22 +114,22 @@
   transition: 0.25s ease;
 }
 
-.forum > a:hover {
+.featured-forum > a:hover {
   background: #30485d;
   transform: translateY(-2px);
 }
 
-.forum > a svg {
+.featured-forum > a svg {
   width: 16px;
 }
 
-.popular-topics {
+.featured-popular-topics {
   display: flex;
   flex-direction: column;
   margin-top: 17px;
 }
 
-.popular-topic {
+.featured-popular-topic {
   display: flex;
   align-items: center;
   gap: 9px;
@@ -141,22 +144,24 @@
   transition: 0.2s ease;
 }
 
-.popular-topic:last-child {
+.featured-popular-topic:last-child {
   border-bottom: none;
 }
 
-.popular-topic svg {
+.featured-popular-topic svg {
   width: 15px;
   height: 15px;
   color: #82909b;
 }
 
-.popular-topic:hover {
+.featured-popular-topic:hover {
   color: #a87c3e;
   padding-right: 5px;
 }
 
-.recent-articles {
+/* Recent Article */
+
+.featured-recent-articles {
   grid-area: recent;
 
   position: relative;
@@ -177,7 +182,7 @@
   box-shadow: 0 4px 14px #192b3b20;
 }
 
-.recent-articles > img {
+.featured-recent-articles > img {
   position: absolute;
   inset: 0;
   z-index: -2;
@@ -189,11 +194,11 @@
   transition: transform 0.6s ease;
 }
 
-.recent-articles:hover > img {
+.featured-recent-articles:hover > img {
   transform: scale(1.04);
 }
 
-.recent-articles::after {
+.featured-recent-articles::after {
   content: "";
   position: absolute;
   inset: 0;
@@ -207,7 +212,7 @@
   );
 }
 
-.recent-articles .tag {
+.featured-tag {
   display: inline-flex;
   align-items: center;
 
@@ -221,7 +226,7 @@
   font-weight: 900;
 }
 
-.article-title {
+.featured-article-title {
   max-width: 85%;
   margin-top: 26px;
 
@@ -231,7 +236,7 @@
   line-height: 1.8;
 }
 
-.article-descreption {
+.featured-article-description {
   max-width: 85%;
   margin: 7px 0 18px;
 
@@ -240,7 +245,7 @@
   line-height: 2.2;
 }
 
-.read-article {
+.featured-read-article {
   margin-top: auto;
 
   display: flex;
@@ -258,12 +263,14 @@
   border-radius: 6px;
 }
 
-.recent-articles > a:hover {
+.featured-recent-articles > a:hover {
   color: #fff;
   gap: 13px;
 }
 
-.popular-articles {
+/* Popular Articles */
+
+.featured-popular-articles {
   grid-area: popular;
 
   padding: 20px 17px;
@@ -279,7 +286,7 @@
   font-weight: 900;
 }
 
-.popular-articles > svg {
+.featured-popular-articles > svg {
   width: 15px;
   height: 15px;
 
@@ -290,13 +297,13 @@
   margin-left: 8px;
 }
 
-.articles {
+.featured-articles-list {
   display: flex;
   flex-direction: column;
   margin-top: 17px;
 }
 
-.article {
+.featured-article-item {
   display: flex;
   align-items: center;
   gap: 10px;
@@ -307,11 +314,11 @@
   border-bottom: 1px solid #e2d9ce;
 }
 
-.article:last-child {
+.featured-article-item:last-child {
   border-bottom: none;
 }
 
-.article > span {
+.featured-article-item > span {
   min-width: 18px;
 
   color: var(--gold);
@@ -319,7 +326,7 @@
   font-weight: 900;
 }
 
-.article > img {
+.featured-article-item > img {
   width: 53px;
   height: 53px;
 
@@ -329,7 +336,7 @@
   background: #ddd5ca;
 }
 
-.art-pop-title {
+.featured-popular-title {
   min-width: 0;
   margin: 0;
 
@@ -339,7 +346,9 @@
   line-height: 1.9;
 }
 
-.get-notification {
+/* Newsletter */
+
+.featured-newsletter {
   grid-area: newsletter;
 
   align-self: start;
@@ -356,7 +365,7 @@
   background: #eae0d2;
 }
 
-.get-notification h2 {
+.featured-newsletter h2 {
   margin: 0 0 10px;
 
   color: var(--navy);
@@ -364,7 +373,7 @@
   font-weight: 900;
 }
 
-.get-notification p {
+.featured-newsletter p {
   margin: 0 0 15px;
 
   color: #67635e;
@@ -372,7 +381,7 @@
   line-height: 2.1;
 }
 
-.get-notification > svg {
+.featured-newsletter > svg {
   width: 21px;
   height: 21px;
 
@@ -381,7 +390,7 @@
   margin-left: 7px;
 }
 
-.get-notification input {
+.featured-newsletter input {
   width: calc(100% - 36px);
   height: 39px;
 
@@ -399,12 +408,12 @@
   transition: 0.2s ease;
 }
 
-.get-notification input:focus {
+.featured-newsletter input:focus {
   border-color: var(--gold);
   box-shadow: 0 0 0 3px #d8ad6620;
 }
 
-.get-notification button {
+.featured-newsletter button {
   width: 100%;
   height: 39px;
 
@@ -424,11 +433,13 @@
   transition: 0.2s ease;
 }
 
-.get-notification button:hover {
+.featured-newsletter button:hover {
   background: #e5bd7d;
 }
 
-.lyrics {
+/* Lyrics */
+
+.featured-lyrics {
   grid-area: lyrics;
 
   display: flex;
@@ -440,9 +451,7 @@
   margin: 0;
 }
 
-/* Popular lyrics list */
-
-.popular-lyrics {
+.featured-popular-lyrics {
   flex: 1;
   min-width: 0;
 
@@ -458,7 +467,7 @@
   border-radius: 12px;
 }
 
-.lyric {
+.featured-lyric {
   display: flex;
   align-items: center;
   gap: 10px;
@@ -469,11 +478,11 @@
   border-bottom: 1px solid #e2d9ce;
 }
 
-.lyric:nth-last-child(-n + 3) {
+.featured-lyric:nth-last-child(-n + 3) {
   border-bottom: none;
 }
 
-.lyric img {
+.featured-lyric img {
   width: 45px;
   height: 45px;
 
@@ -483,7 +492,7 @@
   background: #ded5c9;
 }
 
-.lyric-title {
+.featured-lyric-title {
   flex: 1;
   min-width: 0;
 
@@ -494,7 +503,7 @@
   font-weight: 800;
 }
 
-.lyric-timestamp {
+.featured-lyric-timestamp {
   margin: 0;
 
   color: #89837b;
@@ -502,9 +511,9 @@
   white-space: nowrap;
 }
 
-/* AI lyric generator */
+/* AI Lyric Generator */
 
-.make-lyric {
+.featured-make-lyric {
   position: relative;
   isolation: isolate;
   overflow: hidden;
@@ -524,7 +533,7 @@
   color: white;
 }
 
-.make-lyric::before {
+.featured-make-lyric::before {
   content: "";
   position: absolute;
   inset: 0;
@@ -533,7 +542,7 @@
   background: linear-gradient(110deg, #192b3b 30%, #344b5c 100%);
 }
 
-.make-lyric h2 {
+.featured-make-lyric h2 {
   margin: 0 0 12px;
 
   color: #f4d39d;
@@ -541,7 +550,7 @@
   font-weight: 900;
 }
 
-.make-lyric p {
+.featured-make-lyric p {
   margin: 0 0 20px;
 
   color: #e0e1e1;
@@ -549,7 +558,7 @@
   line-height: 2.2;
 }
 
-.make-lyric a {
+.featured-make-lyric a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -568,10 +577,12 @@
   transition: 0.2s ease;
 }
 
-.make-lyric a:hover {
+.featured-make-lyric a:hover {
   background: #edc987;
   transform: translateY(-2px);
 }
+
+/* Responsive */
 
 @media (max-width: 1050px) {
   .featured-section {
@@ -588,11 +599,11 @@
     gap: 17px;
   }
 
-  .lyrics {
+  .featured-lyrics {
     min-height: 180px;
   }
 
-  .make-lyric {
+  .featured-make-lyric {
     width: 240px;
   }
 }
@@ -612,46 +623,46 @@
     gap: 16px;
   }
 
-  .forum {
+  .featured-forum {
     padding: 20px;
   }
 
-  .recent-articles {
+  .featured-recent-articles {
     min-height: 320px;
     padding: 20px;
   }
 
-  .article-title {
+  .featured-article-title {
     font-size: 23px;
   }
 
-  .popular-articles {
+  .featured-popular-articles {
     padding: 20px;
   }
 
-  .lyrics {
+  .featured-lyrics {
     flex-direction: column;
   }
 
-  .popular-lyrics {
+  .featured-popular-lyrics {
     grid-template-columns: 1fr;
     gap: 0;
   }
 
-  .lyric:nth-last-child(-n + 3) {
+  .featured-lyric:nth-last-child(-n + 3) {
     border-bottom: 1px solid #e2d9ce;
   }
 
-  .lyric:last-child {
+  .featured-lyric:last-child {
     border-bottom: none;
   }
 
-  .make-lyric {
+  .featured-make-lyric {
     width: 100%;
     min-height: 190px;
   }
 
-  .get-notification {
+  .featured-newsletter {
     padding: 20px;
   }
 }

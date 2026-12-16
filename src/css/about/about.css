@@ -1,0 +1,33 @@
+.about {
+  direction: rtl;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #f5f0e8;
+  color: #202b36;
+  font-family: "Vazirmatn", sans-serif;
+}
+
+.about > .about-header {
+  flex-shrink: 0;
+}
+
+.about > .about-main {
+  width: 100%;
+  flex: 1;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.about > footer {
+  width: 100%;
+  margin-top: auto;
+}
+
+@media (max-width: 768px) {
+  .about {
+    overflow-x: hidden;
+  }
+}

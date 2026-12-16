@@ -15,14 +15,14 @@ export default function Navbar() {
           <NavLink to="/">خانه</NavLink>
         </div>
         <div className="shortcut">
-          <NavLink to="Forum">انجمن</NavLink>
+          <NavLink to="/Forum">انجمن</NavLink>
         </div>
         <div className="shortcut">
-          <NavLink to="about">درباره‌ما</NavLink>
+          <NavLink to="/about">درباره‌ما</NavLink>
         </div>
       </div>
       <div className="login-register">
-        <Link to="Auth">ورود/ثبت‌نام</Link>
+        <Link to="/Auth">ورود/ثبت‌نام</Link>
       </div>
     </nav>
   );

@@ -1,0 +1,194 @@
+.header {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1320px;
+  margin: 24px auto 0;
+  padding: 0 32px;
+  direction: rtl;
+}
+
+/* ---------- بنر و اطلاعات پروفایل ---------- */
+.profile-information {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  min-height: 260px;
+  padding: 32px 40px;
+  border-radius: 16px;
+  color: var(--ivory);
+
+  background-color: var(--navy);
+  background-image:
+    linear-gradient(
+      to bottom,
+      rgba(24, 43, 66, 0) 0%,
+      rgba(24, 43, 66, 0.15) 55%,
+      rgba(24, 43, 66, 0.75) 100%
+    ),
+    linear-gradient(
+      to left,
+      rgba(24, 43, 66, 1) 35%,
+      rgba(24, 43, 66, 0.85) 45%,
+      rgba(24, 43, 66, 0.5) 60%,
+      rgba(24, 43, 66, 0.15) 80%,
+      rgba(24, 43, 66, 0) 100%
+    ),
+    url("../../svg/profile-banner.svg");
+  background-repeat: no-repeat, no-repeat, no-repeat;
+  background-size: cover, cover, cover;
+  background-position: center, center, center;
+}
+
+.user-profile-img {
+  flex-shrink: 0;
+  width: 150px;
+  height: 150px;
+  border: 3px solid var(--gold);
+  border-radius: 50%;
+  overflow: hidden;
+  background: var(--blue);
+}
+
+.user-profile-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.user-information h1 {
+  margin: 0 0 8px;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.profile-bio {
+  margin: 0;
+  font-size: 15px;
+  color: rgba(247, 247, 244, 0.8);
+}
+
+/* ---------- نوار آمار ---------- */
+.activity-information {
+  display: flex;
+  align-items: stretch;
+  margin-top: 20px;
+  background: #fbfbf8;
+  border: 1px solid rgba(213, 180, 106, 0.4);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.activity-information button {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 24px 16px;
+  background: transparent;
+  border: none;
+  color: var(--navy);
+  font-family: inherit;
+  cursor: default;
+}
+
+.activity-information button + button {
+  border-inline-start: 1px solid rgba(213, 180, 106, 0.6);
+}
+
+.activity-information button p {
+  margin: 0;
+}
+
+.a-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+}
+
+.a-header svg {
+  width: 22px;
+  height: 22px;
+  color: var(--gold);
+}
+
+/* درباره‌من: عرض بیشتر و راست‌چین */
+.activity-information .about {
+  flex: 2.2;
+  align-items: flex-start;
+  text-align: right;
+  line-height: 1.9;
+  color: var(--charcoal);
+}
+
+.activity-information .about .a-header {
+  margin-bottom: 6px;
+  color: var(--navy);
+  font-size: 18px;
+}
+
+/* آمارها: آیکن بالا، عدد وسط، عنوان پایین */
+.user-level,
+.user-likes,
+.user-articles {
+  gap: 4px;
+}
+
+.user-level .a-header,
+.user-likes .a-header,
+.user-articles .a-header {
+  display: contents;
+}
+
+.user-level .a-header svg,
+.user-likes .a-header svg,
+.user-articles .a-header svg {
+  order: 1;
+}
+
+.user-level > p,
+.user-likes > p,
+.user-articles > p {
+  order: 2;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.user-level .a-header p,
+.user-likes .a-header p,
+.user-articles .a-header p {
+  order: 3;
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--blue);
+}
+
+/* ---------- ریسپانسیو ---------- */
+@media (max-width: 768px) {
+  .header {
+    padding: 0 16px;
+  }
+
+  .profile-information {
+    flex-direction: column;
+    text-align: center;
+    padding: 24px 16px;
+  }
+
+  .activity-information {
+    flex-wrap: wrap;
+  }
+
+  .activity-information .about {
+    flex: 1 1 100%;
+    align-items: center;
+    text-align: center;
+  }
+
+  .activity-information button + button {
+    border-inline-start: none;
+  }
+}

@@ -1,0 +1,64 @@
+.enter-button {
+  width: 100%;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 8px;
+}
+
+.enter-button button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.enter {
+  border: none;
+  background: var(--primary);
+  color: var(--bg);
+  font-weight: 700;
+}
+
+.enter:hover {
+  background: var(--primary-hover);
+}
+
+.or {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.or::before,
+.or::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
+.enter-with-google {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: 1px solid var(--border);
+  background: #fff;
+  color: var(--text);
+}
+
+.enter-with-google:hover {
+  background: var(--bg-soft);
+}
+
+.enter-with-google img {
+  width: 20px;
+  height: 20px;
+}

@@ -9,7 +9,7 @@ export default function FeaturedSection() {
   return (
     <section className="featured-section">
       {/* FORUM */}
-      <div className="forum">
+      <div className="featured-forum">
         <h2>
           <HugeiconsIcon icon={Message02Icon} /> انجمن گفت‌وگو
         </h2>
@@ -22,73 +22,75 @@ export default function FeaturedSection() {
           رفتن به انجمن <HugeiconsIcon icon={ArrowLeft02Icon} />
         </Link>
 
-        <div className="popular-topics">
-          <Link className="popular-topic">
+        <div className="featured-popular-topics">
+          <Link className="featured-popular-topic">
             <HugeiconsIcon icon={Message} /> {}
           </Link>
-          <Link className="popular-topic">
+          <Link className="featured-popular-topic">
             <HugeiconsIcon icon={Message} /> {}
           </Link>
-          <Link className="popular-topic">
+          <Link className="featured-popular-topic">
             <HugeiconsIcon icon={Message} /> {}
           </Link>
-          <Link className="popular-topic">
+          <Link className="featured-popular-topic">
             <HugeiconsIcon icon={Message} /> {}
           </Link>
-          <Link className="popular-topic">
+          <Link className="featured-popular-topic">
             <HugeiconsIcon icon={Message} /> {}
           </Link>
         </div>
       </div>
 
-      <div className="recent-articles">
+      <div className="featured-recent-articles">
         <img src="" alt="article" />
-        <span className="tag">{}</span>
+        <span className="featured-tag">{}</span>
 
-        <div className="article-title">{}</div>
+        <div className="featured-article-title">{}</div>
 
-        <p className="article-descreption">{}</p>
+        <p className="featured-article-description">{}</p>
 
-        <Link to="article" className="read-article">مطالعه مقاله</Link>
+        <Link to="article" className="featured-read-article">
+          مطالعه مقاله
+        </Link>
       </div>
 
-      <div className="popular-articles">
+      <div className="featured-popular-articles">
         <Square />
         پرطرفدارترین‌ها
-        <div className="articles">
-          <div className="article">
+        <div className="featured-articles-list">
+          <div className="featured-article-item">
             <span>1</span>
             <img src="" alt="popular-article" />
-            <p className="art-pop-title">{}</p>
+            <p className="featured-popular-title">{}</p>
           </div>
 
-          <div className="article">
+          <div className="featured-article-item">
             <span>2</span>
             <img src="" alt="popular-article" />
-            <p className="art-pop-title">{}</p>
+            <p className="featured-popular-title">{}</p>
           </div>
 
-          <div className="article">
+          <div className="featured-article-item">
             <span>3</span>
             <img src="" alt="popular-article" />
-            <p className="art-pop-title">{}</p>
+            <p className="featured-popular-title">{}</p>
           </div>
 
-          <div className="article">
+          <div className="featured-article-item">
             <span>4</span>
             <img src="" alt="popular-article" />
-            <p className="art-pop-title">{}</p>
+            <p className="featured-popular-title">{}</p>
           </div>
 
-          <div className="article">
+          <div className="featured-article-item">
             <span>5</span>
             <img src="" alt="popular-article" />
-            <p className="art-pop-title">{}</p>
+            <p className="featured-popular-title">{}</p>
           </div>
         </div>
       </div>
 
-      <div className="get-notification">
+      <div className="featured-newsletter">
         <h2>در خبرنامه‌ما عضو شوید</h2>
         <p>برای دریافت جدید ترین مطالب ایمیل خود را وارد کنید.</p>
 
@@ -97,46 +99,46 @@ export default function FeaturedSection() {
         <button type="submit">عضویت</button>
       </div>
 
-      <div className="lyrics">
-        <div className="popular-lyrics">
-          <div className="lyric">
+      <div className="featured-lyrics">
+        <div className="featured-popular-lyrics">
+          <div className="featured-lyric">
             <img src="" alt="lyric" />
-            <p className="lyric-title">{}</p>
-            <p className="lyric-timestamp">{}</p>
+            <p className="featured-lyric-title">{}</p>
+            <p className="featured-lyric-timestamp">{}</p>
           </div>
 
-          <div className="lyric">
+          <div className="featured-lyric">
             <img src="" alt="lyric" />
-            <p className="lyric-title">{}</p>
-            <p className="lyric-timestamp">{}</p>
+            <p className="featured-lyric-title">{}</p>
+            <p className="featured-lyric-timestamp">{}</p>
           </div>
 
-          <div className="lyric">
+          <div className="featured-lyric">
             <img src="" alt="lyric" />
-            <p className="lyric-title">{}</p>
-            <p className="lyric-timestamp">{}</p>
+            <p className="featured-lyric-title">{}</p>
+            <p className="featured-lyric-timestamp">{}</p>
           </div>
 
-          <div className="lyric">
+          <div className="featured-lyric">
             <img src="" alt="lyric" />
-            <p className="lyric-title">{}</p>
-            <p className="lyric-timestamp">{}</p>
+            <p className="featured-lyric-title">{}</p>
+            <p className="featured-lyric-timestamp">{}</p>
           </div>
 
-          <div className="lyric">
+          <div className="featured-lyric">
             <img src="" alt="lyric" />
-            <p className="lyric-title">{}</p>
-            <p className="lyric-timestamp">{}</p>
+            <p className="featured-lyric-title">{}</p>
+            <p className="featured-lyric-timestamp">{}</p>
           </div>
 
-          <div className="lyric">
+          <div className="featured-lyric">
             <img src="" alt="lyric" />
-            <p className="lyric-title">{}</p>
-            <p className="lyric-timestamp">{}</p>
+            <p className="featured-lyric-title">{}</p>
+            <p className="featured-lyric-timestamp">{}</p>
           </div>
         </div>
 
-        <div className="make-lyric">
+        <div className="featured-make-lyric">
           <h2>محتوا اضافه‌کنید</h2>
 
           <p>با کمک هوش‌مصنوعی، محتوای دلخواهتو بساز!</p>

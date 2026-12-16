@@ -1,5 +1,5 @@
 import { ArrowLeft } from "lucide-react";
-import HeaderBanner from "../../svg/faravahar_traced.svg";
+import HeaderBanner from "../../svg/persian-statue-compressed.webp";
 import { Link } from "react-router-dom";
 import "../../css/Home/HeroSection.css";
 

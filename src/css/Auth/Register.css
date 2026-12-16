@@ -1,0 +1,79 @@
+.register {
+  width: 100%;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.register-header h2 {
+  margin: 0 0 6px;
+  font-size: 1.5rem;
+  color: var(--primary);
+}
+
+.register-header p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.register-form label {
+  margin-top: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.register .input-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 48px;
+  padding: 0 14px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #fff;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.register .input-box:focus-within {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(213, 180, 106, 0.3);
+}
+
+.register .input-box svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  color: var(--muted);
+}
+
+.register .input-box input {
+  flex: 1;
+  height: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: inherit;
+  font-size: 0.95rem;
+  color: var(--text);
+}
+
+.register .input-box input::placeholder {
+  color: var(--muted);
+  opacity: 0.7;
+  font-size: 0.8rem;
+}
+
+.register .input-box input[type="email"],
+.register .input-box input[type="password"] {
+  direction: ltr;
+  text-align: left;
+}
