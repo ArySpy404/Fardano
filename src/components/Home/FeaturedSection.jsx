@@ -95,7 +95,7 @@ export default function FeaturedSection() {
         <p>برای دریافت جدید ترین مطالب ایمیل خود را وارد کنید.</p>
 
         <HugeiconsIcon icon={Email} />
-        <input type="email" />
+        <input type="email" placeholder="Fardano@gmail.com" />
         <button type="submit">عضویت</button>
       </div>
 

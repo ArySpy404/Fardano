@@ -1,0 +1,131 @@
+.dashboard-navbar {
+  width: 100%;
+  height: 76px;
+  padding: 0 32px;
+  background: #192b3b;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  direction: rtl;
+  border-bottom: 1px solid rgba(216, 173, 102, 0.15);
+  box-sizing: border-box;
+}
+
+.name-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 180px;
+}
+
+.name-logo h2 {
+  margin: 0;
+  color: #f5f0e8;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.search {
+  width: 320px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 14px;
+  border: 1px solid rgba(216, 173, 102, 0.2);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.05);
+  color: #d8ad66;
+  transition: 0.2s ease;
+  box-sizing: border-box;
+}
+
+.search:focus-within {
+  border-color: #d8ad66;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.search svg {
+  width: 19px;
+  height: 19px;
+  flex-shrink: 0;
+}
+
+.dashboard-search {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #f5f0e8;
+  font-family: inherit;
+  font-size: 13px;
+}
+
+.dashboard-search::placeholder {
+  color: #aab3bb;
+}
+
+.dark-notification {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 180px;
+  justify-content: flex-end;
+}
+
+.dark-notification button,
+.dark-notification a {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(216, 173, 102, 0.18);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.05);
+  color: #d8ad66;
+  cursor: pointer;
+  transition: 0.2s ease;
+  text-decoration: none;
+  box-sizing: border-box;
+}
+
+.dark-notification button:hover,
+.dark-notification a:hover {
+  background: rgba(216, 173, 102, 0.15);
+  border-color: #d8ad66;
+}
+
+.dark-notification svg {
+  width: 19px;
+  height: 19px;
+}
+
+@media (max-width: 700px) {
+  .dashboard-navbar {
+    height: 68px;
+    padding: 0 16px;
+  }
+
+  .name-logo,
+  .dark-notification {
+    min-width: auto;
+  }
+
+  .name-logo h2 {
+    font-size: 18px;
+  }
+
+  .logo {
+    width: 30px;
+    height: 30px;
+  }
+
+  .search {
+    width: min(45%, 260px);
+  }
+
+  .dark-notification {
+    gap: 7px;
+  }
+}

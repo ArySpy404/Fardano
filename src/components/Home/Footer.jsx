@@ -22,7 +22,7 @@ export default function Footer() {
       <div className="access-column">
         <Link to="/articles">مقالات</Link>
         <Link to="/forum">انجمن گفت‌وگو</Link>
-        <Link to="/create-lyric">ازار های هوشمند</Link>
+        <Link to="/create-lyric">ابزار های هوشمند</Link>
       </div>
       <div className="our-links">
         <p>با ما همرا باشید؛ برای ساختن فردایی روشن تر...</p>

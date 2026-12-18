@@ -1,0 +1,173 @@
+.dashboard-welcomeBanner {
+  width: 100%;
+  min-height: 220px;
+  padding: 38px 48px;
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+
+  background-color: #192b3b;
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(25, 43, 59, 0.94) 0%,
+      rgba(25, 43, 59, 0.78) 42%,
+      rgba(25, 43, 59, 0.18) 100%
+    ),
+    url("../../svg/welcome-banner.png");
+
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  border-radius: 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Content */
+
+.d-w-b-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  position: relative;
+  z-index: 1;
+  max-width: 700px;
+}
+
+/* Welcome title */
+
+.d-w-b-content h2 {
+  margin: 0;
+  color: #f5f0e8;
+  font-size: 34px;
+  font-weight: 800;
+  line-height: 1.8;
+  font-family: inherit;
+  letter-spacing: -0.5px;
+}
+
+.d-w-b-content h2 span {
+  color: #e8c58b;
+}
+
+/* Daily quote */
+
+.daily-quote {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 2px;
+  max-width: 650px;
+}
+
+.quote-icon {
+  color: #d8ad66;
+  font-family: Georgia, serif;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1;
+  opacity: 0.95;
+  flex-shrink: 0;
+}
+
+.daily-quote-text {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.daily-quote-text p {
+  margin: 0;
+  color: #f5f0e8;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 2;
+}
+
+/* Author */
+
+.quote-author {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.quote-author span {
+  color: #e8c58b;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.quote-author small {
+  color: rgba(245, 240, 232, 0.65);
+  font-size: 11px;
+  font-weight: 400;
+}
+
+/* Quote number */
+
+.quote-number {
+  color: rgba(245, 240, 232, 0.5);
+  font-size: 10px;
+  font-weight: 400;
+  margin-top: 2px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .dashboard-welcomeBanner {
+    min-height: 175px;
+    padding: 26px 24px;
+    border-radius: 16px;
+
+    background-position: center;
+  }
+
+  .d-w-b-content {
+    gap: 8px;
+  }
+
+  .d-w-b-content h2 {
+    font-size: 25px;
+  }
+
+  .daily-quote {
+    gap: 7px;
+  }
+
+  .quote-icon {
+    font-size: 36px;
+  }
+
+  .daily-quote-text p {
+    font-size: 13px;
+    line-height: 1.9;
+  }
+
+  .quote-author span {
+    font-size: 12px;
+  }
+
+  .quote-author small {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 420px) {
+  .dashboard-welcomeBanner {
+    padding: 22px 18px;
+  }
+
+  .d-w-b-content h2 {
+    font-size: 21px;
+  }
+
+  .daily-quote-text p {
+    font-size: 12px;
+  }
+}

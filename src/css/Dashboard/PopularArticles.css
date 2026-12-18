@@ -1,0 +1,124 @@
+/* Main container */
+.dashboard-popular {
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  background: #fffaf3;
+  border: 1px solid #eee2d3;
+  border-radius: 16px;
+  box-shadow: 0 3px 12px rgba(49, 39, 28, 0.06);
+  direction: rtl;
+}
+
+/* Header */
+.dashboard-popular-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 60px;
+  padding: 0 18px;
+  background: #20334e;
+  color: #fffaf3;
+}
+
+.dashboard-popular-header svg {
+  width: 21px;
+  height: 21px;
+  color: #e5bd75;
+}
+
+.dashboard-popular-header p {
+  margin: 0;
+  font-family: "Vazirmatn", sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+/* List */
+.dashboard-popular-list {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+/* Item */
+.dashboard-popular-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-width: 0;
+  min-height: 86px;
+  padding: 12px 15px;
+  border-bottom: 1px solid #eee6dc;
+  transition: background 0.2s ease;
+}
+
+.dashboard-popular-item:last-child {
+  border-bottom: none;
+}
+
+.dashboard-popular-item:hover {
+  background: #f9f1e6;
+}
+
+/* Image */
+.dashboard-popular-image {
+  display: block;
+  flex-shrink: 0;
+  width: 58px;
+  height: 58px;
+  object-fit: cover;
+  border-radius: 10px;
+  background: #eee5d8;
+}
+
+/* Info */
+.dashboard-popular-info {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+/* Article title */
+.dashboard-popular-name {
+  overflow: hidden;
+  margin: 0;
+  color: #263951;
+  font-family: "Vazirmatn", sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.8;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Views */
+.dashboard-popular-views {
+  margin: 0;
+  color: #978a7b;
+  font-family: "Vazirmatn", sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .dashboard-popular-header {
+    min-height: 54px;
+    padding: 0 14px;
+  }
+
+  .dashboard-popular-item {
+    min-height: 76px;
+    padding: 10px 12px;
+  }
+
+  .dashboard-popular-image {
+    width: 50px;
+    height: 50px;
+  }
+}

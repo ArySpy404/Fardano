@@ -1,0 +1,147 @@
+.dashboard-events {
+  width: 100%;
+  background: #f9f1e7;
+  border: 1px solid #ede2d5;
+  border-radius: 17px;
+  overflow: hidden;
+  direction: rtl;
+  box-shadow: 0 3px 10px rgba(37, 48, 67, 0.05);
+}
+
+/* Header */
+.d-e-title {
+  width: 100%;
+  min-height: 60px;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #243650;
+  color: #fdf9f3;
+}
+
+.d-e-title p {
+  margin: 0;
+  font-family: inherit;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.d-e-title svg {
+  width: 21px;
+  height: 21px;
+  color: #d9c092;
+}
+
+/* Events list */
+.d-events {
+  display: flex;
+  flex-direction: column;
+  padding: 10px 16px;
+}
+
+.d-event {
+  display: grid;
+  grid-template-columns: 60px 1fr;
+  grid-template-rows: auto auto;
+  align-items: center;
+  column-gap: 12px;
+  padding: 10px 4px;
+  border-bottom: 1px solid #ede3d8;
+}
+
+.d-event:last-child {
+  border-bottom: none;
+}
+
+.event-date {
+  grid-column: 1;
+  grid-row: 1 / 3;
+  width: 60px;
+  min-height: 62px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  background: #dcd1ed;
+  color: #263650;
+  border-radius: 12px;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.event-title {
+  grid-column: 2;
+  grid-row: 1;
+  margin: 0;
+  color: #243650;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.8;
+}
+
+.event-time {
+  grid-column: 2;
+  grid-row: 2;
+  margin: 3px 0 0;
+  color: #8c8177;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* Empty state */
+.events-empty {
+  min-height: 155px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 20px;
+  color: #9b8e82;
+  text-align: center;
+}
+
+.events-empty svg {
+  width: 30px;
+  height: 30px;
+  color: #c6b18f;
+  stroke-width: 1.5;
+}
+
+.events-empty p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .d-e-title {
+    min-height: 54px;
+    padding: 0 15px;
+  }
+
+  .d-e-title p {
+    font-size: 15px;
+  }
+
+  .d-events {
+    padding: 8px 12px;
+  }
+
+  .d-event {
+    grid-template-columns: 52px 1fr;
+    column-gap: 10px;
+  }
+
+  .event-date {
+    width: 52px;
+    min-height: 56px;
+    font-size: 15px;
+  }
+
+  .event-title {
+    font-size: 12px;
+  }
+}

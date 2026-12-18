@@ -1,6 +1,6 @@
 import { Lightbulb, Megaphone, MessagesCircle, Quote } from "lucide-react";
 import "../../css/about/about-main.css";
-import aboutFooterBanner from "../../svg/Ancient Ruins and Inscribed Stone Tablet.png";
+import aboutFooterBanner from "../../svg/about-footer.png";
 
 export default function AboutMain() {
   return (

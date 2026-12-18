@@ -1,0 +1,135 @@
+.dashboard-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  width: 100%;
+  direction: rtl;
+}
+
+.dashboard-stat {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-width: 0;
+  min-height: 118px;
+  padding: 20px;
+  background: #fffaf3;
+  border: 1px solid #f1e7d9;
+  border-radius: 16px;
+  box-shadow: 0 3px 10px rgba(67, 48, 30, 0.06);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.dashboard-stat:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 18px rgba(67, 48, 30, 0.1);
+}
+
+.d-s-content {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.d-s-content h2 {
+  margin: 0;
+  color: #1e304a;
+  font-family: "Vazirmatn", sans-serif;
+  font-size: 32px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.d-s-content p {
+  margin: 0;
+  color: #81796f;
+  font-family: "Vazirmatn", sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.d-s-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 66px;
+  height: 66px;
+  border-radius: 50%;
+}
+
+.d-s-icon svg {
+  width: 29px;
+  height: 29px;
+  stroke-width: 2.2;
+}
+
+/* Replies */
+.dashboard-stat:nth-child(1) .d-s-icon {
+  background: #dceee4;
+  color: #57977c;
+}
+
+/* Articles */
+.dashboard-stat:nth-child(2) .d-s-icon {
+  background: #e5e3ef;
+  color: #4a587c;
+}
+
+/* Topics */
+.dashboard-stat:nth-child(3) .d-s-icon {
+  background: #e5eaf4;
+  color: #405d91;
+}
+
+/* Lyrics */
+.dashboard-stat:nth-child(4) .d-s-icon {
+  background: #f8e9ca;
+  color: #c8943e;
+}
+
+/* Responsive */
+@media (max-width: 1100px) {
+  .dashboard-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .dashboard-stats {
+    gap: 12px;
+  }
+
+  .dashboard-stat {
+    min-height: 95px;
+    padding: 14px;
+    border-radius: 13px;
+  }
+
+  .d-s-content h2 {
+    font-size: 25px;
+  }
+
+  .d-s-content p {
+    font-size: 13px;
+  }
+
+  .d-s-icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .d-s-icon svg {
+    width: 23px;
+    height: 23px;
+  }
+}
+
+@media (max-width: 380px) {
+  .dashboard-stats {
+    grid-template-columns: 1fr;
+  }
+}

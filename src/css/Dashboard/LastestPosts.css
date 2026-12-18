@@ -1,0 +1,161 @@
+.lastest-posts {
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  background: #fffaf3;
+  border: 1px solid #f0e5d7;
+  border-radius: 17px;
+  box-shadow: 0 3px 12px rgba(49, 39, 28, 0.06);
+  direction: rtl;
+}
+
+/* Header */
+
+.l-p-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 60px;
+  padding: 0 22px;
+  background: #20334e;
+  color: #fffaf3;
+}
+
+.l-p-title svg {
+  width: 21px;
+  height: 21px;
+  stroke-width: 1.8;
+  color: #d7bd89;
+}
+
+.l-p-title p {
+  margin: 0;
+  font-family: "Vazirmatn", sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+/* Posts */
+
+.l-posts {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.l-post {
+  position: relative;
+  min-height: 130px;
+  padding: 20px 112px 18px 20px;
+  border-bottom: 1px solid #eee5da;
+  direction: rtl;
+  transition: background 0.2s ease;
+}
+
+.l-post:last-child {
+  border-bottom: none;
+}
+
+.l-post:hover {
+  background: #fbf3e8;
+}
+
+/* Profile image */
+
+.l-post-img {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 76px;
+  height: 76px;
+  object-fit: cover;
+  border-radius: 12px;
+  background: #eee5d8;
+}
+
+/* Post title */
+
+.post-topic-title {
+  margin: 0 0 8px;
+  color: #20334e;
+  font-family: "Vazirmatn", sans-serif;
+  font-size: 15px;
+  font-weight: 750;
+  line-height: 1.8;
+}
+
+/* Post excerpt */
+
+.part-of-post {
+  display: -webkit-box;
+  overflow: hidden;
+  margin: 0 0 10px;
+  color: #81796f;
+  font-family: "Vazirmatn", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.9;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+/* Metadata */
+
+.sent-time,
+.post-writer {
+  display: inline-block;
+  margin: 0 0 0 14px;
+  color: #999084;
+  font-family: "Vazirmatn", sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.post-writer {
+  color: #8b7967;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .l-p-title {
+    min-height: 54px;
+    padding: 0 16px;
+  }
+
+  .l-post {
+    min-height: 115px;
+    padding: 15px 90px 15px 14px;
+  }
+
+  .l-post-img {
+    top: 17px;
+    right: 14px;
+    width: 62px;
+    height: 62px;
+  }
+
+  .post-topic-title {
+    font-size: 14px;
+  }
+
+  .part-of-post {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .l-post {
+    padding-right: 78px;
+  }
+
+  .l-post-img {
+    width: 54px;
+    height: 54px;
+  }
+
+  .sent-time,
+  .post-writer {
+    font-size: 11px;
+  }
+}
