@@ -1,70 +1,128 @@
-# Getting Started with Create React App
+# Faradano
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+<p align="center">
+  <strong>A Student Publication & Community Platform</strong>
+</p>
 
-## Available Scripts
+<p align="center">
+  A digital space for students to write, share ideas, explore knowledge, and connect with others.
+</p>
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## About
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+**Faradano** is a student-focused publication and community platform built to bring writing, knowledge sharing, and student interaction together.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+It provides an environment where students can publish articles, participate in discussions, explore educational content, discover events, and use smart tools to enhance their learning experience.
 
-### `npm test`
+Faradano aims to make knowledge sharing and student collaboration more accessible through a unified digital platform.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Features
 
-### `npm run build`
+- **Dashboard** – A personalized space to manage user activities and content.
+- **Articles** – Write, publish, explore, and manage articles.
+- **Forum** – A community space for discussions and knowledge sharing.
+- **Events** – Discover student events and activities.
+- **AI-Powered Tools** – Smart tools designed to support learning, content creation, and improve the overall user experience.
+- **Authentication** – User registration, login, and account management.
+- **About** – Learn more about Faradano and its mission.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Tech Stack
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### Frontend
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- React
+- Vite
+- JavaScript
+- CSS
 
-### `npm run eject`
+### Backend
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+- Python
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## Project Structure
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+```text
+Faradano/
+├── public/
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── css/
+│   └── ...
+├── index.html
+├── package.json
+└── vite.config.js
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## Getting Started
 
-## Learn More
+### Prerequisites
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Make sure you have the following installed:
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+- Node.js
+- npm
+- Python
 
-### Code Splitting
+### Installation
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+**1. Clone the repository**
 
-### Analyzing the Bundle Size
+```bash
+git clone https://github.com/ArySpy404/Faradano.git
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+**2. Navigate to the project directory**
 
-### Making a Progressive Web App
+```bash
+cd Faradano
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+**3. Install frontend dependencies**
 
-### Advanced Configuration
+```bash
+npm install
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+**4. Start the development server**
 
-### Deployment
+```bash
+npm run dev
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+### Backend Setup
 
-### `npm run build` fails to minify
+Navigate to the backend directory and install the required Python dependencies based on the project's configuration.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Run the backend server using its configured startup command.
+
+## Project Goals
+
+Faradano aims to create a collaborative digital environment where students can:
+
+- Express their ideas through writing.
+- Share knowledge and experiences.
+- Connect with other students.
+- Participate in meaningful discussions.
+- Discover educational and cultural opportunities.
+- Improve their learning experience with smart tools.
+
+## Contributing
+
+Contributions, suggestions, and feedback are welcome.
+
+If you have ideas for improving Faradano, feel free to open an issue or submit a pull request.
+
+## License
+
+This project does not currently specify a license.
+
+---
+
+<p align="center">
+  <strong>Faradano</strong>
+  <br/>
+  Made with passion for learning, knowledge, and creativity.
+</p>
