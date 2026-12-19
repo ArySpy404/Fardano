@@ -9,7 +9,7 @@ export default function Forum() {
     <div className="forum">
       <Navbar />
       <Header />
-      <Main/>
+      <Main />
       <Footer />
     </div>
   );

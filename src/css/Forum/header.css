@@ -1,112 +1,56 @@
-
 .forum-header {
-  position: relative;
-  direction: rtl;
-  width: 100%;
-  height: 217px;
-  overflow: hidden;
-  background-color: #f3ece0;
   display: flex;
-  align-items: center;
-  justify-content: center;
-  isolation: isolate;
+  align-items: stretch;
+  justify-content: space-between;
+  height: 220px;
+  overflow: hidden;
+  background: var(--sand);
+  border-bottom: 1px solid var(--line);
 }
 
 .forum-header > img {
-  position: absolute;
-  top: 0;
+  flex: none;
   height: 100%;
-  width: auto;
+  max-width: 30%;
   object-fit: cover;
-  user-select: none;
-  pointer-events: none;
-  z-index: 1;
-}
-
-.forum-header > img:first-of-type {
-  right: 0;
-  object-position: right center;
-}
-
-.forum-header > img:last-of-type {
-  left: 0;
-  object-position: left center;
 }
 
 .interlocution {
-  position: absolute;
-  top: 50%;
-  left: 70%;
-  right: auto;
-  transform: translate(-50%, -50%);
-  width: 30%;
-  min-width: 280px;
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 0 24px;
   text-align: center;
-  z-index: 2;
 }
 
 .interlocution h1 {
-  margin: 0 0 8px;
-  font-size: clamp(38px, 5vw, 64px);
-  font-weight: 900;
-  line-height: 1.15;
-  color: #1b2340;
-  letter-spacing: -0.5px;
+  margin: 0;
+  color: var(--navy);
+  font-size: clamp(2.25rem, 5vw, 3.75rem);
+  font-weight: 800;
+  line-height: 1.25;
 }
 
 .interlocution p {
   margin: 0;
-  font-size: clamp(11px, 1.15vw, 15px);
-  font-weight: 600;
-  line-height: 1.7;
-  color: #1f2540;
+  max-width: 46ch;
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: var(--ink);
 }
 
-@media (max-width: 1024px) {
+@media (max-width: 800px) {
   .forum-header {
-    height: 190px;
-  }
-
-  .interlocution {
-    width: 40%;
-    min-width: 250px;
-  }
-
-  .interlocution h1 {
-    font-size: clamp(34px, 5vw, 48px);
-  }
-}
-
-@media (max-width: 640px) {
-  .forum-header {
-    height: 160px;
+    height: auto;
+    min-height: 160px;
+    padding: 24px 0;
   }
 
   .forum-header > img {
-    opacity: 0.3;
-  }
-
-  .interlocution {
-    left: 50%;
-    width: 90%;
-    min-width: unset;
-  }
-
-  .interlocution h1 {
-    font-size: 34px;
-  }
-
-  .interlocution p {
-    font-size: 12px;
-  }
-}
-
-@media (max-width: 380px) {
-  .forum-header {
-    height: 145px;
-  }
-
-  .interlocution h1 {
-    font-size: 29px;
+    display: none;
   }
 }

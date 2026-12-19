@@ -61,7 +61,7 @@
   background: #89949e;
 }
 
-.sidebar {
+.dashboard-link {
   width: 100%;
   min-height: 46px;
   padding: 0 13px;
@@ -84,7 +84,7 @@
     color 0.2s ease;
 }
 
-.sidebar svg {
+.dashboard-link svg {
   width: 20px;
   height: 20px;
   flex-shrink: 0;
@@ -92,28 +92,28 @@
   transition: color 0.2s ease;
 }
 
-.sidebar span {
+.dashboard-link span {
   flex: 1;
   text-align: right;
 }
 
-.sidebar:hover {
+.dashboard-link:hover {
   background: rgba(255, 255, 255, 0.06);
   color: #f5f0e8;
 }
 
-.sidebar:hover svg {
+.dashboard-link:hover svg {
   color: #d8ad66;
 }
 
-.sidebar.active {
+.dashboard-link.active {
   background: rgba(216, 173, 102, 0.15);
   color: #e8c98f;
   font-weight: 600;
   position: relative;
 }
 
-.sidebar.active::before {
+.dashboard-link.active::before {
   content: "";
   position: absolute;
   right: 0;
@@ -124,7 +124,7 @@
   background: #d8ad66;
 }
 
-.sidebar.active svg {
+.dashboard-link.active svg {
   color: #d8ad66;
 }
 
@@ -163,14 +163,14 @@
     font-size: 14px;
   }
 
-  .sidebar {
+  .dashboard-link {
     min-height: 44px;
     padding: 0 10px;
     gap: 10px;
     font-size: 12px;
   }
 
-  .sidebar svg {
+  .dashboard-link svg {
     width: 19px;
     height: 19px;
   }

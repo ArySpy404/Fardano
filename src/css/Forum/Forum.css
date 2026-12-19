@@ -1,5 +1,37 @@
 .forum {
-    height: 100vh;
-    background-color: #F1E8D5;
-    overflow-x: hidden;
+  --navy: #1b2742;
+  --navy-soft: #34456b;
+  --cream: #f3eee3;
+  --sand: #ece5d6;
+  --sand-deep: #ddd3bd;
+  --gold: #d9a95b;
+  --gold-deep: #c4903f;
+  --gold-soft: #f3e3c3;
+  --ink: #1d2433;
+  --muted: #7d7867;
+  --line: #e8e1d1;
+  --surface: #fffdf8;
+  --radius: 14px;
+  --shadow: 0 6px 18px rgba(27, 39, 66, 0.08);
+
+  direction: rtl;
+  min-height: 100vh;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: "Vazirmatn", "Estedad", system-ui, sans-serif;
+}
+
+.forum a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.forum button,
+.forum input {
+  font-family: inherit;
+}
+
+.forum :focus-visible {
+  outline: 2px solid var(--gold-deep);
+  outline-offset: 2px;
 }

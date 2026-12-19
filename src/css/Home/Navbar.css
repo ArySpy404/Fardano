@@ -16,11 +16,11 @@ nav {
   align-items: center;
   justify-content: space-between;
 
-  background: #F1E8D5;
+  background: #f1e8d5;
   border-bottom: 1px solid rgba(32, 32, 29, 0.16);
 
   font-family: "Vazirmatn", sans-serif;
-  color: #20201D;
+  color: #20201d;
   position: relative;
   z-index: 10;
 }
@@ -32,13 +32,12 @@ nav {
   min-width: 245px;
 }
 
-
 .name-logo h1 {
   display: flex;
   flex-direction: column;
   gap: 1px;
   margin: 0;
-  color: #20201D;
+  color: #20201d;
   font-size: 11px;
   font-weight: 600;
   line-height: 1.8;
@@ -46,7 +45,7 @@ nav {
 }
 
 .name-logo h1 span {
-  color: #202F3D;
+  color: #202f3d;
   font-size: 29px;
   font-weight: 900;
   line-height: 1.25;
@@ -70,7 +69,7 @@ nav {
   position: relative;
   display: inline-block;
   padding: 14px 0;
-  color: #37352F;
+  color: #37352f;
   font-size: 13px;
   font-weight: 600;
   text-decoration: none;
@@ -85,12 +84,12 @@ nav {
   bottom: 3px;
   width: 0;
   height: 3px;
-  background: #D5B16B;
+  background: #d5b16b;
   transition: width 0.25s ease;
 }
 
 .shortcut a:hover {
-  color: #A16E35;
+  color: #a16e35;
 }
 
 .shortcut a:hover::after,
@@ -99,7 +98,7 @@ nav {
 }
 
 .shortcut a.active {
-  color: #8D652F;
+  color: #8d652f;
 }
 
 .login-register {
@@ -117,9 +116,9 @@ nav {
   padding: 11px 18px;
   box-sizing: border-box;
 
-  color: #F1E8D5;
-  background: #202F3D;
-  border: 1px solid #202F3D;
+  color: #f1e8d5 !important;
+  background: #202f3d;
+  border: 1px solid #202f3d;
 
   font-size: 13px;
   font-weight: 600;
@@ -133,8 +132,8 @@ nav {
 }
 
 .login-register a:hover {
-  background: #C34A32;
-  border-color: #C34A32;
+  background: #c34a32;
+  border-color: #c34a32;
 }
 
 @media (max-width: 1000px) {

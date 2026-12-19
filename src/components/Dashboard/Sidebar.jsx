@@ -68,7 +68,9 @@ export default function Sidebar() {
             key={item.path}
             to={item.path}
             end={item.path}
-            className={({ isActive }) => `sidebar ${isActive ? "active" : ""}`}
+            className={({ isActive }) =>
+              `dashboard-link ${isActive ? "active" : ""}`
+            }
           >
             <Icon size={22} strokeWidth={2} />
             <span>{item.title}</span>
